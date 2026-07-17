@@ -5,7 +5,7 @@ import '../service/database_helper.dart';
 class EditTripScreen extends StatefulWidget {
   final HE180442Trip trip;
   
-  const EditTripScreen({Key? key, required this.trip}) : super(key: key);
+  const EditTripScreen({super.key, required this.trip});
 
   @override
   State<EditTripScreen> createState() => _EditTripScreenState();
@@ -110,7 +110,7 @@ class _EditTripScreenState extends State<EditTripScreen> {
                 },
               ),
               DropdownButtonFormField<String>(
-                value: _selectedType,
+                initialValue: _selectedType,
                 decoration: const InputDecoration(labelText: 'Type'),
                 items: ['Long', 'Short', 'Carpooling'].map((String type) {
                   return DropdownMenuItem<String>(

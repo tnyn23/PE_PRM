@@ -4,15 +4,15 @@ import 'package:sqflite_common_ffi/sqflite_ffi.dart';
 import 'view/trip_list.dart';
 
 void main() {
-  if (Platform.isWindows || Platform.isLinux) {
+  if (Platform.isWindows || Platform.isLinux || Platform.isMacOS) {
     sqfliteFfiInit();
     databaseFactory = databaseFactoryFfi;
   }
-  runApp(const TripmgtApp());
+  runApp(const Tripmgtapp());
 }
 
-class TripmgtApp extends StatelessWidget {
-  const TripmgtApp({Key? key}) : super(key: key);
+class Tripmgtapp extends StatelessWidget {
+  const Tripmgtapp({Key? key}) : super(key: key);
 
   @override
   Widget build(BuildContext context) {

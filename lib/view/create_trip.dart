@@ -3,7 +3,7 @@ import '../entity/trip.dart';
 import '../service/database_helper.dart';
 
 class CreateTripScreen extends StatefulWidget {
-  const CreateTripScreen({Key? key}) : super(key: key);
+  const CreateTripScreen({super.key});
 
   @override
   State<CreateTripScreen> createState() => _CreateTripScreenState();
@@ -107,7 +107,7 @@ class _CreateTripScreenState extends State<CreateTripScreen> {
                 },
               ),
               DropdownButtonFormField<String>(
-                value: _selectedType,
+                initialValue: _selectedType,
                 decoration: const InputDecoration(labelText: 'Type'),
                 items: ['Long', 'Short', 'Carpooling'].map((String type) {
                   return DropdownMenuItem<String>(
